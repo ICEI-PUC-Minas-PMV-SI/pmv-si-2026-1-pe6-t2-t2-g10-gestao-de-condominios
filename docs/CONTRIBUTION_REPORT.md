@@ -1,6 +1,6 @@
 # 📊 Relatório de Contribuições do Projeto
 
-**Última atualização:** 21/12/2026 00:06
+**Última atualização:** 28/12/2026 00:06
 
 ---
 
@@ -13,13 +13,13 @@
 | Gabriela              |         4 |      4088 |      1487 |         50 |              0 |               0 |
 | Gabriela Rios         |         8 |        66 |        75 |          4 |              7 |               3 |
 | LeandroAugustoSantos  |        51 |      1476 |       638 |         18 |             37 |               4 |
-| github-actions[bot]   |       103 |       705 |       674 |          3 |            103 |               1 |
+| github-actions[bot]   |       104 |       715 |       680 |          3 |            104 |               1 |
 | github-classroom[bot] |         1 |      2152 |         0 |         45 |              1 |              13 |
 
 
 ## 📅 Contribuições Semanais (Todo o Semestre)
 
-**2026-12-14**: github-actions[bot]: 1
+**2026-12-14**: github-actions[bot]: 2
 
 **2026-12-07**: github-actions[bot]: 1
 
@@ -62,8 +62,6 @@
 **2026-07-20**: github-actions[bot]: 1
 
 **2026-07-13**: github-actions[bot]: 1
-
-**2026-07-06**: github-actions[bot]: 1
 
 
 
